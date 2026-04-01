@@ -1,0 +1,241 @@
+.navbar {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.navbarContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbarLogo {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbarLogo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.navbarTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.navbarMenu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbarItem {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+
+.navbarItem:hover {
+  color: var(--text-primary);
+}
+
+.navbarItem.active {
+  color: var(--text-primary);
+}
+
+.navbarItem.active::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--text-primary);
+}
+
+.userMenu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.userRole {
+  color: var(--text-muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.logoutButton {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logoutButton:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hover);
+  background: var(--surface-bg);
+}
+
+.mobileMenuToggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--text-secondary);
+}
+
+.mobileMenuToggle:hover {
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+.mobileMenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-color);
+  animation: slideDown 0.3s ease-out;
+}
+
+.mobileMenuList {
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.mobileMenuItem {
+  display: block;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  transition: color 0.3s ease;
+  border-radius: 8px;
+  margin: 0 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: calc(100% - 2rem);
+  text-align: left;
+}
+
+.mobileMenuItem:hover {
+  color: var(--text-primary);
+  background: var(--surface-bg);
+}
+
+.mobileMenuItem.active {
+  color: var(--text-primary);
+  background: var(--surface-bg);
+}
+
+.mobileLogoutButton {
+  display: block;
+  color: var(--text-secondary);
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  transition: color 0.3s ease;
+  border-radius: 8px;
+  margin: 0.5rem 1rem 1rem;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  width: calc(100% - 2rem);
+  text-align: left;
+  font-size: 14px;
+}
+
+.mobileLogoutButton:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hover);
+  background: var(--surface-bg);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbarMenu {
+    display: none;
+  }
+  
+  .userMenu {
+    display: none;
+  }
+  
+  .mobileMenuToggle {
+    display: block;
+  }
+  
+  .mobileMenu {
+    display: block;
+  }
+  
+  .navbarTitle {
+    font-size: 1.25rem;
+  }
+  
+  .navbarBrand {
+    gap: 12px;
+  }
+  
+  .navbarLogo {
+    width: 28px;
+    height: 28px;
+  }
+}

@@ -1,0 +1,166 @@
+.navbar {
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.navbarContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbarLogo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--gold-gradient);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbarLogo img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.navbarTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.navbarMenu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbarItem {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+.navbarItem:hover {
+  color: var(--gold-primary);
+}
+
+.navbarItem.active {
+  color: var(--gold-primary);
+}
+
+.navbarItem.active::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--gold-gradient);
+}
+
+.mobileMenuToggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--silver-primary);
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--text-secondary);
+}
+
+.mobileMenuToggle:hover {
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+}
+
+.mobileMenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-color);
+  animation: slideDown 0.3s ease-out;
+}
+
+.mobileMenuList {
+  list-style: none;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.mobileMenuItem {
+  display: block;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.75rem 1rem;
+  transition: color 0.3s ease;
+  border-radius: 8px;
+}
+
+.mobileMenuItem:hover {
+  color: var(--gold-primary);
+  background: rgba(255, 215, 0, 0.1);
+}
+
+.mobileMenuItem.active {
+  color: var(--gold-primary);
+  background: rgba(255, 215, 0, 0.1);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbarMenu {
+    display: none;
+  }
+  
+  .mobileMenuToggle {
+    display: block;
+  }
+  
+  .mobileMenu {
+    display: block;
+  }
+  
+  .navbarTitle {
+    font-size: 1.25rem;
+  }
+}

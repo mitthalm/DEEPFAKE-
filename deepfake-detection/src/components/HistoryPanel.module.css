@@ -1,0 +1,119 @@
+.historyPanel {
+  padding: 1.5rem;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.historyHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.historyTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-teal));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.historyCount {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.historyEmpty {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-secondary);
+}
+
+.historyEmpty svg {
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-muted);
+}
+
+.historyList {
+  max-height: 24rem;
+  overflow-y: auto;
+}
+
+.historyItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.historyItem:hover {
+  border-color: rgba(0, 212, 255, 0.3);
+}
+
+.historyItemLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.historyFileIcon {
+  padding: 0.5rem;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: 8px;
+  color: var(--neon-blue);
+}
+
+.historyFileName {
+  font-weight: 500;
+  color: white;
+  max-width: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.historyTimestamp {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.historyResult {
+  text-align: right;
+}
+
+.historyResultStatus {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.historyResultConfidence {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.real {
+  color: #10b981;
+}
+
+.fake {
+  color: #ef4444;
+}

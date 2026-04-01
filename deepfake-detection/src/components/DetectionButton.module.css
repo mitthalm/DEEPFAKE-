@@ -1,0 +1,63 @@
+.detectionButton {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.button {
+  padding: 1rem 2rem;
+  border-radius: 9999px;
+  font-weight: bold;
+  font-size: 1.125rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.button:disabled {
+  background: #374151;
+  color: #6b7280;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.button:not(:disabled) {
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-teal));
+  color: white;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.button:not(:disabled):hover {
+  transform: scale(1.05);
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(168, 85, 247, 0.2));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.button:not(:disabled):hover::before {
+  opacity: 1;
+}
+
+.buttonContent {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.spinningIcon {
+  animation: spin 1s linear infinite;
+}

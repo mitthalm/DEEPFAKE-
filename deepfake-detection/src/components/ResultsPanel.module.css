@@ -1,0 +1,291 @@
+.resultsPanel {
+  margin-top: 2rem;
+}
+
+.processingCard {
+  padding: 2rem;
+  text-align: center;
+  border: 2px dashed #6b7280;
+  border-radius: 16px;
+}
+
+.processingContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.spinner {
+  position: relative;
+  width: 5rem;
+  height: 5rem;
+}
+
+.spinner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 4px solid rgba(0, 212, 255, 0.3);
+  border-radius: 50%;
+}
+
+.spinner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 4px solid var(--neon-blue);
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+}
+
+.processingTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-teal));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.processingSubtitle {
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
+.progressBar {
+  width: 100%;
+  max-width: 28rem;
+  margin-top: 1rem;
+}
+
+.progressBarTrack {
+  width: 100%;
+  height: 0.5rem;
+  background: #374151;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple));
+  border-radius: 9999px;
+  width: 70%;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.progressBarLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.emptyState {
+  padding: 2rem;
+  text-align: center;
+  border: 2px dashed #6b7280;
+  border-radius: 16px;
+}
+
+.emptyStateIcon {
+  width: 3rem;
+  height: 3rem;
+  color: #6b7280;
+  margin: 0 auto 1rem;
+}
+
+.emptyStateText {
+  color: var(--text-secondary);
+}
+
+.mainResultCard {
+  padding: 2rem;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 212, 255, 0.2);
+  margin-bottom: 1.5rem;
+}
+
+.resultHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.resultHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.resultIcon {
+  width: 3rem;
+  height: 3rem;
+}
+
+.resultTitle {
+  font-size: 1.875rem;
+  font-weight: bold;
+}
+
+.resultTitle.real {
+  color: #10b981;
+}
+
+.resultTitle.fake {
+  color: #ef4444;
+}
+
+.resultSubtitle {
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.processingTime {
+  text-align: right;
+}
+
+.processingTimeLabel {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.processingTimeValue {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: white;
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.chartCard {
+  margin-bottom: 1rem;
+}
+
+.chartTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-teal));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.chartContainer {
+  height: 12.5rem;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.legendColor {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+}
+
+.legendColor.real {
+  background: #10b981;
+}
+
+.legendColor.fake {
+  background: #ef4444;
+}
+
+.heatmapCard {
+  padding: 1.5rem;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.heatmapTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-teal));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heatmapContainer {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.heatmapImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.heatmapOverlay {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+}
+
+.heatmapOverlayText {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .resultHeader {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .resultHeaderLeft {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .processingTime {
+    text-align: center;
+  }
+}
